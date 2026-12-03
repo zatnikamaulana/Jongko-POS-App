@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="jongkopos-logo.png" alt="Logo JongkoPOS" width="180" />
+  <img src="jongkopos-logo.jpeg" alt="Logo JongkoPOS" width="180" />
 
   <h1>JongkoPOS</h1>
   <p><strong>Aplikasi Kasir Desktop Lokal — 100% Offline untuk UMKM</strong></p>
